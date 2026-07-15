@@ -347,7 +347,7 @@
     ════════════════════════════════════════════════════ */
     #weeks { background: var(--cream); }
     .weeks-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px;
+      display: grid; grid-template-columns: 1fr; gap: 40px;
     }
     .week-card {
       background: var(--glass-bg); backdrop-filter: blur(14px);
@@ -356,7 +356,7 @@
       transition: transform .35s cubic-bezier(.23,1,.32,1), box-shadow .35s;
       display: flex; flex-direction: column;
     }
-    .week-card:hover { transform: translateY(-8px) scale(1.01); box-shadow: var(--shadow-lg); }
+    .week-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
     .week-card-header {
       padding: 28px 28px 18px;
       position: relative; overflow: hidden;
@@ -386,16 +386,21 @@
       border-radius: 99px; padding: 3px 11px; font-size: .73rem; font-weight: 600;
       border: 1px solid var(--rose-200);
     }
-    .week-dl-btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: linear-gradient(135deg, var(--rose-600), var(--rose-500));
-      color: #fff; padding: 10px 20px; border-radius: 99px;
-      font-size: .82rem; font-weight: 700; text-decoration: none;
-      box-shadow: 0 4px 16px rgba(188,36,32,.28);
-      transition: all .25s; align-self: flex-start;
+    .pdf-viewer-wrap {
+      margin-top: 24px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+      box-shadow: inset 0 2px 10px rgba(0,0,0,0.04);
+      background: #fdfdfd;
     }
-    .week-dl-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(188,36,32,.38); }
-    .week-dl-btn svg { width: 14px; height: 14px; }
+    .pdf-viewer-wrap iframe {
+      width: 100%;
+      height: 75vh;
+      min-height: 600px;
+      border: none;
+      display: block;
+    }
 
     /* ════════════════════════════════════════════════════
        TIMELINE
@@ -779,10 +784,9 @@
             <span class="week-tag">Cấu trúc thư mục</span>
             <span class="week-tag">Tổ chức dữ liệu</span>
           </div>
-          <a href="BÁO CÁO BÀI 1.pdf" download class="week-dl-btn" id="dl-week1">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Tải báo cáo Tuần 1 (.pdf)
-          </a>
+          <div class="pdf-viewer-wrap">
+            <iframe src="BÁO CÁO BÀI 1.pdf" title="Báo cáo Tuần 1"></iframe>
+          </div>
         </div>
       </article>
 
@@ -803,10 +807,9 @@
             <span class="week-tag">Đánh giá nguồn</span>
             <span class="week-tag">Thông tin học thuật</span>
           </div>
-          <a href="BÁO CÁO BÀI 2.docx" download class="week-dl-btn" id="dl-week2">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Tải báo cáo Tuần 2 (.docx)
-          </a>
+          <div class="pdf-viewer-wrap">
+            <iframe src="BÁO CÁO BÀI 2.pdf" title="Báo cáo Tuần 2"></iframe>
+          </div>
         </div>
       </article>
 
@@ -827,10 +830,9 @@
             <span class="week-tag">Role Prompting</span>
             <span class="week-tag">Bloom's Taxonomy</span>
           </div>
-          <a href="BÁO CÁO BÀI 3.docx" download class="week-dl-btn" id="dl-week3">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Tải báo cáo Tuần 3 (.docx)
-          </a>
+          <div class="pdf-viewer-wrap">
+            <iframe src="BÁO CÁO BÀI 3.pdf" title="Báo cáo Tuần 3"></iframe>
+          </div>
         </div>
       </article>
 
@@ -851,10 +853,9 @@
             <span class="week-tag">Zalo nhóm</span>
             <span class="week-tag">Google Forms</span>
           </div>
-          <a href="BÁO CÁO BÀI 4.docx" download class="week-dl-btn" id="dl-week4">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Tải báo cáo Tuần 4 (.docx)
-          </a>
+          <div class="pdf-viewer-wrap">
+            <iframe src="BÁO CÁO BÀI 4.pdf" title="Báo cáo Tuần 4"></iframe>
+          </div>
         </div>
       </article>
 
@@ -875,10 +876,9 @@
             <span class="week-tag">Infographic A4</span>
             <span class="week-tag">Nội dung số</span>
           </div>
-          <a href="BÁO CÁO BÀI 5.docx" download class="week-dl-btn" id="dl-week5">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Tải báo cáo Tuần 5 (.docx)
-          </a>
+          <div class="pdf-viewer-wrap">
+            <iframe src="BÁO CÁO BÀI 5.pdf" title="Báo cáo Tuần 5"></iframe>
+          </div>
         </div>
       </article>
 
@@ -899,10 +899,9 @@
             <span class="week-tag">Nguyên tắc cá nhân</span>
             <span class="week-tag">Tư duy phản biện</span>
           </div>
-          <a href="BÁO CÁO BÀI 6.docx" download class="week-dl-btn" id="dl-week6">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Tải báo cáo Tuần 6 (.docx)
-          </a>
+          <div class="pdf-viewer-wrap">
+            <iframe src="BÁO CÁO BÀI 6.pdf" title="Báo cáo Tuần 6"></iframe>
+          </div>
         </div>
       </article>
 
@@ -1224,20 +1223,7 @@
   `;
   document.head.appendChild(sparkleStyle);
 
-  /* ── Week card 3-D hover tilt ────────────────── */
-  document.querySelectorAll('.week-card').forEach(card => {
-    card.addEventListener('mousemove', e => {
-      const rect = card.getBoundingClientRect();
-      const cx = rect.left + rect.width  / 2;
-      const cy = rect.top  + rect.height / 2;
-      const dx = (e.clientX - cx) / (rect.width  / 2);
-      const dy = (e.clientY - cy) / (rect.height / 2);
-      card.style.transform = `translateY(-8px) rotateY(${dx*4}deg) rotateX(${-dy*3}deg) scale(1.01)`;
-    });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = '';
-    });
-  });
+
 
   /* ── Initial calls ───────────────────────────── */
   updateProgress();
